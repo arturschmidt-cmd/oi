@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 1º Ano - Futuro da Terra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f8f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: #2E7D32;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            color: white;
+            padding: 15px 10px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+        }
+
+        nav button:hover {
+            background-color: #1b5e20;
+        }
+
+        .page {
+            display: none;
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .active {
+            display: block;
+        }
+
+        h2 {
+            color: #2E7D32;
+            font-size: 1.8em;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .card {
+            background-color: #dff0d8;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .quiz, form {
+            background-color: #e0f7fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        input, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #2E7D32;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #1b5e20;
+        }
+
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Agrinho 1º Ano</h1>
+    <p>Futuro da Terra, Equilíbrio e Sustentabilidade</p>
+</header>
+
+<nav>
+    <button onclick="showPage('futuro')">Futuro da Terra</button>
+    <button onclick="showPage('equilibrio')">Equilíbrio</button>
+    <button onclick="showPage('sustentabilidade')">Sustentabilidade</button>
+    <button onclick="showPage('contato')">Contato</button>
+</nav>
+
+<!-- Páginas -->
+<section id="futuro" class="page active">
+    <h2>Futuro da Terra</h2>
+    <p>O futuro da Terra depende das escolhas que fazemos hoje. Nosso planeta enfrenta desafios como o aquecimento global, a poluição, o desmatamento e o desperdício de recursos naturais. Esses problemas afetam o clima, a biodiversidade e a qualidade de vida das pessoas.
+        Para garantir um futuro melhor, é necessário adotar práticas sustentáveis, como economizar água e energia, reciclar materiais, reduzir a produção de lixo e proteger as florestas. A tecnologia também pode ajudar por meio do desenvolvimento de energias renováveis, como a solar e a eólica, que causam menos impactos ao meio ambiente.
+        Além disso, a educação ambiental é fundamental para conscientizar as novas gerações sobre a importância de cuidar da natureza. Quando cada pessoa faz sua parte, pequenas ações se transformam em grandes mudanças.
+        Se governos, empresas e cidadãos trabalharem juntos, será possível construir um planeta mais equilibrado, saudável e sustentável. O futuro da Terra está em nossas mãos, e as atitudes tomadas hoje definirão a qualidade de vida das próximas gerações.</p>
+    <div class="card">
+        <p>Curiosidade: Até 2050, poderá haver mais plástico nos oceanos do que peixes!</p>
+    </div>
+</section>
+
+<section id="equilibrio" class="page">
+    <h2>Equilíbrio Ambiental</h2>
+    <p>O equilíbrio ambiental é a harmonia entre os seres vivos e o meio ambiente. Ele acontece quando plantas, animais, seres humanos e recursos naturais convivem de forma sustentável, mantendo o funcionamento saudável dos ecossistemas.
+        Cada ser vivo possui um papel importante na natureza. As plantas produzem oxigênio e servem de alimento para muitos animais. Os animais ajudam na dispersão de sementes e no controle de populações de outras espécies. Quando um desses elementos é prejudicado, todo o ecossistema pode ser afetado.
+        A ação humana pode causar desequilíbrios ambientais por meio do desmatamento, da poluição dos rios e do ar, das queimadas e do descarte inadequado de resíduos. Essas atividades podem provocar a perda da biodiversidade, mudanças climáticas e a escassez de recursos naturais.
+        Para preservar o equilíbrio ambiental, é importante adotar atitudes responsáveis, como economizar água, reciclar materiais, evitar o desperdício, proteger áreas verdes e respeitar os animais e seus habitats. Essas ações ajudam a conservar a natureza e garantem um ambiente saudável para as gerações atuais e futuras.
+        Manter o equilíbrio ambiental é essencial para a vida no planeta, pois dele dependem a qualidade do ar, da água, dos alimentos e o bem-estar de todos os seres vivos.</p>
+    <div class="card">
+        <p>Exemplo: Florestas equilibradas ajudam a manter a qualidade do ar e a biodiversidade.</p>
+    </div>
+</section>
+
+<section id="sustentabilidade" class="page">
+    <h2>Sustentabilidade</h2>
+    <p>Sustentabilidade é agir de forma a proteger o meio ambiente, garantir justiça social e usar recursos de forma consciente.</p>
+    
+    
+    <title>Sustentabilidade por Estado do Brasil | Tabela Interativa</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #e0f2e9 0%, #c8e6df 100%);
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding: 2rem 1.5rem;
+            color: #1a2e2c;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 2rem;
+            backdrop-filter: blur(2px);
+            box-shadow: 0 20px 35px -12px rgba(0, 32, 16, 0.25);
+            overflow: hidden;
+            padding: 1.5rem 1rem 2rem 1rem;
+            transition: all 0.2s;
+        }
+
+        h1 {
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.9rem;
+            margin: 0 0 0.3rem 0;
+            background: linear-gradient(135deg, #1c6e43, #2b8c5e);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+        }
+
+        .sub {
+            text-align: center;
+            color: #2d6a4f;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            border-bottom: 2px solid #b7e4c7;
+            display: inline-block;
+            width: auto;
+            margin-left: auto;
+            margin-right: auto;
+            padding-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        /* filtros / barra de busca */
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.8rem;
+            background: #f8fef9;
+            padding: 0.8rem 1.2rem;
+            border-radius: 60px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+
+        .search-box {
+            flex: 2;
+            min-width: 180px;
+            display: flex;
+            align-items: center;
+            background: white;
+            border-radius: 40px;
+            padding: 0.3rem 0.8rem;
+            border: 1px solid #cfe8da;
+            transition: 0.2s;
+        }
+
+        .search-box:focus-within {
+            border-color: #2b8c5e;
+            box-shadow: 0 0 0 3px rgba(43,140,94,0.2);
+        }
+
+        .search-box input {
+            width: 100%;
+            border: none;
+            padding: 0.6rem 0.5rem;
+            font-size: 0.9rem;
+            background: transparent;
+            outline: none;
+            font-weight: 500;
+        }
+
+        .search-box span {
+            color: #4a7c6f;
+            padding: 0 0.3rem;
+        }
+
+        .region-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .region-btn {
+            background: white;
+            border: none;
+            padding: 0.45rem 1rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: 0.2s;
+            color: #1f4e3c;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid #c8e0d4;
+        }
+
+        .region-btn.active {
+            background: #2b8c5e;
+            color: white;
+            border-color: #2b8c5e;
+            box-shadow: 0 2px 8px rgba(43,140,94,0.3);
+        }
+
+        .region-btn:hover:not(.active) {
+            background: #d0f0e2;
+            border-color: #9ac2ae;
+        }
+
+        .info-badge {
+            font-size: 0.75rem;
+            background: #e9f5ef;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #195a42;
+        }
+
+        /* tabela responsiva */
+        .table-wrapper {
+            overflow-x: auto;
+            border-radius: 1.2rem;
+            margin-top: 0.5rem;
+            box-shadow: 0 4px 14px rgba(0, 20, 10, 0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            background: white;
+            border-radius: 1.2rem;
+            min-width: 780px;
+        }
+
+        th {
+            background: #2b5e45;
+            color: white;
+            padding: 1rem 0.8rem;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            position: sticky;
+            top: 0;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 0.85rem 0.7rem;
+            border-bottom: 1px solid #e2f0ea;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        tr:hover td {
+            background-color: #f1fcf7;
+            transition: 0.1s;
+        }
+
+        .estado-cell {
+            font-weight: 700;
+            background-color: #fafefb;
+            text-align: left;
+            color: #1c5a43;
+        }
+
+        .badge-sust {
+            display: inline-block;
+            padding: 0.25rem 0.7rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-align: center;
+            min-width: 70px;
+        }
+
+        .alta {
+            background: #c7f9cc;
+            color: #1f6e43;
+            border-left: 3px solid #2c8c5a;
+        }
+
+        .media {
+            background: #fff3cd;
+            color: #9e6d0b;
+            border-left: 3px solid #e6b800;
+        }
+
+        .baixa {
+            background: #ffe1de;
+            color: #bc3900;
+            border-left: 3px solid #e05a2a;
+        }
+
+        .progress {
+            width: 80px;
+            background: #e9ecef;
+            border-radius: 20px;
+            height: 8px;
+            display: inline-block;
+            overflow: hidden;
+            vertical-align: middle;
+            margin-right: 5px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 20px;
+            background: #2b8c5e;
+            width: 0%;
+        }
+
+        .score-num {
+            font-weight: 600;
+            font-size: 0.85rem;
+        }
+
+        footer {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #4f7b6b;
+            border-top: 1px dashed #cfe4da;
+            padding-top: 1.2rem;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 1rem;
+            }
+            .toolbar {
+                border-radius: 1.2rem;
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .region-filter {
+                justify-content: center;
+            }
+            th, td {
+                padding: 0.7rem 0.4rem;
+                font-size: 0.8rem;
+            }
+            .badge-sust {
+                font-size: 0.7rem;
+                padding: 0.2rem 0.5rem;
+                min-width: 55px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🌱 Painel de Sustentabilidade</h1>
+    <div style="text-align: center;">
+        <div class="sub">Estados do Brasil · Indicadores ambientais, sociais e energéticos</div>
+    </div>
+
+    <div class="toolbar">
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="searchInput" placeholder="Buscar estado (ex: Pará, São Paulo, Amazonas...)" autocomplete="off">
+        </div>
+        <div class="region-filter">
+            <button class="region-btn active" data-region="all">🌎 Todas as regiões</button>
+            <button class="region-btn" data-region="Norte">🌳 Norte</button>
+            <button class="region-btn" data-region="Nordeste">🏖️ Nordeste</button>
+            <button class="region-btn" data-region="Centro-Oeste">🌾 Centro-Oeste</button>
+            <button class="region-btn" data-region="Sudeste">🏙️ Sudeste</button>
+            <button class="region-btn" data-region="Sul">🍃 Sul</button>
+        </div>
+        <div class="info-badge">
+            📊 Índice ESG+: 0-100 • Quanto maior, mais sustentável
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table id="sustentabilidadeTable">
+            <thead>
+                <tr>
+                    <th>Estado</th>
+                    <th>Região</th>
+                    <th>Índice Sustentável (ESG+)</th>
+                    <th>Energia Renovável (%)</th>
+                    <th>Gestão Resíduos</th>
+                    <th>Qualidade do Ar</th>
+                    <th>Status Geral</th>
+                </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Os dados serão preenchidos via JS a partir de um array -->
+                </tbody>
+        </table>
+    </div>
+    <footer>
+        🌿 Dados com base em projeções de indicadores ambientais (2025) • Índice composto por: área protegida, matriz energética, saneamento, reciclagem e políticas climáticas.
+        <br> Valores ilustrativos para fins educacionais sobre sustentabilidade regional.
+    </footer>
+</div>
+
+<script>
+    // --------------------------------------------------------------
+    // Dataset: cada estado do Brasil com indicadores de sustentabilidade
+    // --------------------------------------------------------------
+    const estadosData = [
+        // Região Norte
+        { nome: "Acre", regiao: "Norte", indice: 68.4, energiaRenov: 74, residuos: "Coleta seletiva em expansão", qualidadeAr: "Boa", scoreQualidade: 85 },
+        { nome: "Amapá", regiao: "Norte", indice: 72.1, energiaRenov: 81, residuos: "Programas de reciclagem", qualidadeAr: "Muito Boa", scoreQualidade: 92 },
+        { nome: "Amazonas", regiao: "Norte", indice: 70.5, energiaRenov: 78, residuos: "Desafios logísticos", qualidadeAr: "Moderada", scoreQualidade: 76 },
+        { nome: "Pará", regiao: "Norte", indice: 63.2, energiaRenov: 68, residuos: "Pressão por mineração", qualidadeAr: "Regular", scoreQualidade: 65 },
+        { nome: "Rondônia", regiao: "Norte", indice: 65.8, energiaRenov: 71, residuos: "Coleta seletiva parcial", qualidadeAr: "Boa", scoreQualidade: 80 },
+        { nome: "Roraima", regiao: "Norte", indice: 66.9, energiaRenov: 73, residuos: "Infraestrutura em desenvolvimento", qualidadeAr: "Boa", scoreQualidade: 82 },
+        { nome: "Tocantins", regiao: "Norte", indice: 68.0, energiaRenov: 76, residuos: "Avanços em cooperativas", qualidadeAr: "Boa", scoreQualidade: 84 },
+        // Região Nordeste
+        { nome: "Alagoas", regiao: "Nordeste", indice: 59.4, energiaRenov: 65, residuos: "Reciclagem crescente", qualidadeAr: "Moderada", scoreQualidade: 70 },
+        { nome: "Bahia", regiao: "Nordeste", indice: 66.7, energiaRenov: 72, residuos: "Gestão mista", qualidadeAr: "Boa (litoral)", scoreQualidade: 79 },
+        { nome: "Ceará", regiao: "Nordeste", indice: 71.3, energiaRenov: 85, residuos: "Programa de coleta seletiva forte", qualidadeAr: "Boa", scoreQualidade: 83 },
+        { nome: "Maranhão", regiao: "Nordeste", indice: 58.9, energiaRenov: 62, residuos: "Desafios estruturais", qualidadeAr: "Regular", scoreQualidade: 64 },
+        { nome: "Paraíba", regiao: "Nordeste", indice: 64.5, energiaRenov: 69, residuos: "Cooperativas atuantes", qualidadeAr: "Boa", scoreQualidade: 78 },
+        { nome: "Pernambuco", regiao: "Nordeste", indice: 68.2, energiaRenov: 74, residuos: "Aterros sustentáveis", qualidadeAr: "Moderada", scoreQualidade: 75 },
+        { nome: "Piauí", regiao: "Nordeste", indice: 62.7, energiaRenov: 70, residuos: "Projetos de compostagem", qualidadeAr: "Boa", scoreQualidade: 77 },
+        { nome: "Rio Grande do Norte", regiao: "Nordeste", indice: 67.4, energiaRenov: 80, residuos: "Gestão em evolução", qualidadeAr: "Boa", scoreQualidade: 81 },
+        { nome: "Sergipe", regiao: "Nordeste", indice: 63.3, energiaRenov: 67, residuos: "Coleta seletiva incipiente", qualidadeAr: "Boa", scoreQualidade: 74 },
+        // Região Centro-Oeste
+        { nome: "Distrito Federal", regiao: "Centro-Oeste", indice: 79.5, energiaRenov: 88, residuos: "Alta taxa de reciclagem", qualidadeAr: "Boa", scoreQualidade: 88 },
+        { nome: "Goiás", regiao: "Centro-Oeste", indice: 70.2, energiaRenov: 75, residuos: "Programas regionais", qualidadeAr: "Moderada", scoreQualidade: 73 },
+        { nome: "Mato Grosso", regiao: "Centro-Oeste", indice: 60.8, energiaRenov: 66, residuos: "Desafios do agro", qualidadeAr: "Regular (queimadas)", scoreQualidade: 58 },
+        { nome: "Mato Grosso do Sul", regiao: "Centro-Oeste", indice: 68.9, energiaRenov: 73, residuos: "Consciência ecológica", qualidadeAr: "Boa", scoreQualidade: 79 },
+        // Região Sudeste
+        { nome: "Espírito Santo", regiao: "Sudeste", indice: 72.6, energiaRenov: 77, residuos: "Gestão integrada", qualidadeAr: "Boa", scoreQualidade: 83 },
+        { nome: "Minas Gerais", regiao: "Sudeste", indice: 68.8, energiaRenov: 74, residuos: "Minerodutos monitorados", qualidadeAr: "Moderada", scoreQualidade: 72 },
+        { nome: "Rio de Janeiro", regiao: "Sudeste", indice: 66.3, energiaRenov: 68, residuos: "Projetos de lixão zero", qualidadeAr: "Regular", scoreQualidade: 65 },
+        { nome: "São Paulo", regiao: "Sudeste", indice: 77.4, energiaRenov: 82, residuos: "Reciclagem avançada", qualidadeAr: "Moderada (RMSP)", scoreQualidade: 74 },
+        // Região Sul
+        { nome: "Paraná", regiao: "Sul", indice: 74.9, energiaRenov: 80, residuos: "Coleta seletiva modelo", qualidadeAr: "Boa", scoreQualidade: 85 },
+        { nome: "Rio Grande do Sul", regiao: "Sul", indice: 73.5, energiaRenov: 79, residuos: "Economia circular forte", qualidadeAr: "Boa", scoreQualidade: 84 },
+        { nome: "Santa Catarina", regiao: "Sul", indice: 78.2, energiaRenov: 84, residuos: "Excelência em gestão", qualidadeAr: "Muito Boa", scoreQualidade: 90 }
+    ];
+
+    // Ajuste: adicionar campo "status" com base no índice ESG+
+    function definirStatus(indice) {
+        if (indice >= 75) return { classe: "alta", texto: "🌟 Alta Sustentabilidade" };
+        if (indice >= 62) return { classe: "media", texto: "📈 Em evolução" };
+        return { classe: "baixa", texto: "⚠️ Desafios críticos" };
+    }
+
+    // Preencher linha da tabela
+    function renderTable(dataArray) {
+        const tbody = document.getElementById('tableBody');
+        tbody.innerHTML = '';
+        if (dataArray.length === 0) {
+            const emptyRow = document.createElement('tr');
+            emptyRow.innerHTML = `<td colspan="7" style="text-align:center; padding: 2rem;">🌱 Nenhum estado encontrado com os filtros selecionados. Tente outra busca.</td>`;
+            tbody.appendChild(emptyRow);
+            return;
+        }
+
+        dataArray.forEach(estado => {
+            const row = document.createElement('tr');
+            const statusObj = definirStatus(estado.indice);
+            
+            // Barra de progresso para representar índice
+            const progressWidth = (estado.indice / 100) * 100;
+            const progressBar = `<div class="progress"><div class="progress-fill" style="width: ${progressWidth}%;"></div></div><span class="score-num">${estado.indice.toFixed(1)}</span>`;
+            
+            // Para qualidade do ar, exibimos texto + um mini indicador visual (Score opcional)
+            const qualArTexto = estado.qualidadeAr;
+            // Criar badge de gestão de resíduos com ícone simbólico
+            let residuosIcon = "♻️ ";
+            let residuosTexto = estado.residuos;
+            if (estado.residuos.toLowerCase().includes("desafio") || estado.residuos.toLowerCase().includes("pressão")) residuosIcon = "⚠️ ";
+            else if (estado.residuos.toLowerCase().includes("avanço") || estado.residuos.toLowerCase().includes("cooperativas")) residuosIcon = "✅ ";
+            else if (estado.residuos.toLowerCase().includes("reciclagem") || estado.residuos.toLowerCase().includes("seletiva")) residuosIcon = "♻️ ";
+            
+            // status badge
+            const statusBadge = `<span class="badge-sust ${statusObj.classe}">${statusObj.texto}</span>`;
+            
+            row.innerHTML = `
+                <td class="estado-cell">${estado.nome}</td>
+                <td>${estado.regiao}</td>
+                <td style="min-width: 115px;">${progressBar}</td>
+                <td><strong>${estado.energiaRenov}%</strong> <span style="font-size:0.7rem;">⚡ renovável</span></td>
+                <td>${residuosIcon} ${residuosTexto}</td>
+                <td>🌬️ ${qualArTexto}</td>
+                <td>${statusBadge}</td>
+            `;
+            tbody.appendChild(row);
+        });
+    }
+
+    // dados mestres
+    let allData = [...estadosData];
+    let currentRegionFilter = "all";
+    let currentSearchTerm = "";
+
+    function filterAndRender() {
+        let filtered = [...allData];
+        
+        // filtro por região
+        if (currentRegionFilter !== "all") {
+            filtered = filtered.filter(est => est.regiao === currentRegionFilter);
+        }
+        
+        // filtro por texto (case-insensitive, busca no nome e região)
+        if (currentSearchTerm.trim() !== "") {
+            const term = currentSearchTerm.trim().toLowerCase();
+            filtered = filtered.filter(est => est.nome.toLowerCase().includes(term) || est.regiao.toLowerCase().includes(term));
+        }
+        
+        renderTable(filtered);
+    }
+
+    // Eventos dos botões de região
+    const regionBtns = document.querySelectorAll('.region-btn');
+    regionBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const region = btn.getAttribute('data-region');
+            currentRegionFilter = region;
+            regionBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            filterAndRender();
+        });
+    });
+
+    // Evento de busca
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', (e) => {
+        currentSearchTerm = e.target.value;
+        filterAndRender();
+    });
+
+    // Inicialização da tabela
+    filterAndRender();
+</script>
+</body>
+</html>
+</section>
+
+<section id="contato" class="page">
+    <h2>Contato</h2>
+    <p>Compartilhe suas ideias para um futuro sustentável!</p>
+    <form onsubmit="alert('Mensagem enviada!'); return false;">
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu email" required>
+        <textarea placeholder="Escreva sua mensagem aqui" rows="5" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>🌱 Juntos pelo futuro da Terra!</p>
+</footer>
+
+<script>
+    function showPage(pageId) {
+        const pages = document.querySelectorAll('.page');
+        pages.forEach(page => page.classList.remove('active'));
+        document.getElementById(pageId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
